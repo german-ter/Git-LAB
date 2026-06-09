@@ -15,7 +15,6 @@ int main(int argc, char **argv)
     last[strlen(last)-1] = '\0';
 
     printf("Hello %s %s!\n", first, last);
-    printf("This line is a mistake!\n");
     return 0;
 }
 
